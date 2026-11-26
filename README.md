@@ -6,6 +6,8 @@ Bugphyzz is a database of microbial annotations harmonized from different source
 
 This repository contains the code for reproducing the 10-fold cross-validation of the ASR methods used for propagation.
 
+This repository is one step of the bugphyzz pipeline; the table under [How the data are produced](https://github.com/waldronlab/bugphyzz#how-the-data-are-produced) in the bugphyzz README shows how the repositories fit together.
+
 ## Contents
 
 ### Main directory
